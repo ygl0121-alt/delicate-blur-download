@@ -71,6 +71,6 @@ Mac에서 확인: 터미널에 `shasum -a 256 DelicateBlur-0.5.0-mac.dmg`
 
 <div align="center">
 
-ⓒ 2026 **DELICATE** · 문의: ygl0121@gmail.com
+ⓒ 2026 **DELICATE** · 문의: choi_0121@delicate0121.com
 
 </div>
