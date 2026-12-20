@@ -9,6 +9,7 @@ made by **DELICATE**
 
 </div>
 
+
 ---
 
 ## 내려받기 (무료)
@@ -24,7 +25,7 @@ made by **DELICATE**
 
 ## 무료 / 유료 차이
 
-| | 무료 | 유료 (₩5,000, 한 번 결제) |
+| | 무료 | 유료 ($3.99 ≈ ₩5,000, 한 번 결제) |
 |---|---|---|
 | 얼굴·번호판 자동 블러 | ✅ | ✅ |
 | 한 영상 길이 | **최대 1분** | **무제한** |
@@ -32,8 +33,9 @@ made by **DELICATE**
 | 업데이트 | ✅ | ✅ |
 
 - 프로그램은 **하나**예요. 무료로 쓰다가, **유료 키**를 넣으면 제한이 풀려요.
-- 결제하면 라이선스 키를 메일로 보내 드려요. 프로그램의 **[정품 인증]** 버튼에 붙여넣으면 끝. (PC 2대까지)
-- 구매 문의: **choi_0121@delicate0121.com**  *(결제 페이지가 열리면 여기에 링크가 올라와요.)*
+- **무제한 키 구매 → [여기서 구매하기](https://delicatechoi.gumroad.com/l/myvbjj)** (카드 결제, 즉시 발급)
+- 결제하면 **라이선스 키가 바로 나오고 메일로도 와요.** 프로그램의 **[정품 인증]** 버튼에 붙여넣으면 끝. (키 1개로 PC 2대까지)
+- 구매 문의: **choi_0121@delicate0121.com**
 
 ## 설치 방법
 
@@ -45,7 +47,7 @@ made by **DELICATE**
 **Mac**
 1. `DelicateBlur-0.5.0-mac.dmg` 를 받아 두 번 누르세요.
 2. **Delicate Blur** 를 **Applications** 폴더로 끌어다 놓으세요.
-3. 처음 열 때 경고가 뜨면 **마우스 오른쪽 클릭 → 열기** 로 실행하세요.
+3. 처음 열 때 *"확인되지 않은 개발자"* 경고가 뜨면 **마우스 오른쪽 클릭 → 열기** 로 실행하세요. (한 번만 하면 다음부턴 그냥 열려요.)
 
 ## 안전 안내
 
@@ -56,8 +58,8 @@ made by **DELICATE**
 ### 파일 체크섬 (SHA-256)
 
 ```
-30b87193ba4169faed9029187b2b80e1242fadeb112de6de06a97a842a3a5f4e  DelicateBlur-Setup-0.5.0.exe
-28a88a59cf7ca8bd6776bb8e5a22714ca9b5f11efe2ee8b4de79f5f3c07358be  DelicateBlur-0.5.0-mac.dmg
+00d96a42046520a6dc770ab96313d3f4b6fd73abb7cfda0ab6ba36d33707b888  DelicateBlur-Setup-0.5.0.exe
+bd9e2da7131c43eb09d0d7f27240d67babf563b3a93e259067ec0ad34977d128  DelicateBlur-0.5.0-mac.dmg
 ```
 
 Windows에서 확인: PowerShell에 `Get-FileHash .\DelicateBlur-Setup-0.5.0.exe -Algorithm SHA256`
