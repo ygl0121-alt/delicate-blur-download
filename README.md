@@ -1,0 +1,63 @@
+<div align="center">
+
+# Delicate Blur
+
+**영상 속 얼굴과 번호판을 자동으로 흐리게 만드는 무료 프로그램**
+made by **DELICATE**
+
+[![다운로드](https://img.shields.io/badge/download-latest-ff69b4?style=for-the-badge)](https://github.com/ygl0121-alt/delicate-blur-download/releases/latest)
+
+</div>
+
+---
+
+## 내려받기
+
+아래에서 본인 컴퓨터에 맞는 파일을 받으세요.
+
+| 운영체제 | 파일 | 받는 곳 |
+|---|---|---|
+| **Windows 10 / 11 (64비트)** | `DelicateBlur-Setup-0.5.0.exe` | [최신 릴리스](https://github.com/ygl0121-alt/delicate-blur-download/releases/latest) |
+| **Mac (Apple 실리콘 · M1 이상)** | `DelicateBlur-0.5.0-mac.dmg` | [최신 릴리스](https://github.com/ygl0121-alt/delicate-blur-download/releases/latest) |
+
+> 사용법은 유튜브 영상을 참고하세요. (설명란 링크)
+
+## 설치 방법
+
+**Windows**
+1. `DelicateBlur-Setup-0.5.0.exe` 를 받아 두 번 누르세요.
+2. "Windows의 PC 보호" 창이 뜨면 **추가 정보 → 실행**을 누르세요. (아직 유료 서명 인증서가 없어 처음엔 이렇게 떠요. 아래 체크섬으로 파일이 바뀌지 않았는지 확인할 수 있어요.)
+3. 안내를 따라 설치하면 바탕화면에 아이콘이 생겨요.
+
+**Mac**
+1. `DelicateBlur-0.5.0-mac.dmg` 를 받아 두 번 누르세요.
+2. **Delicate Blur** 를 **Applications** 폴더로 끌어다 놓으세요.
+3. 처음 열 때 경고가 뜨면 **마우스 오른쪽 클릭 → 열기** 로 실행하세요.
+
+## 안전 안내
+
+- 이 프로그램은 **영상을 인터넷으로 보내지 않아요.** 모든 처리는 본인 컴퓨터 안에서만 이뤄져요.
+- 꼭 **이 페이지(공식 다운로드)** 에서만 받으세요. 다른 곳에서 받은 파일은 위험할 수 있어요.
+- 받은 파일이 바뀌지 않았는지 확인하려면 아래 체크섬과 비교하세요.
+
+### 파일 체크섬 (SHA-256)
+
+```
+30b87193ba4169faed9029187b2b80e1242fadeb112de6de06a97a842a3a5f4e  DelicateBlur-Setup-0.5.0.exe
+28a88a59cf7ca8bd6776bb8e5a22714ca9b5f11efe2ee8b4de79f5f3c07358be  DelicateBlur-0.5.0-mac.dmg
+```
+
+Windows에서 확인: PowerShell에 `Get-FileHash .\DelicateBlur-Setup-0.5.0.exe -Algorithm SHA256`
+Mac에서 확인: 터미널에 `shasum -a 256 DelicateBlur-0.5.0-mac.dmg`
+
+## 포함된 공개 소프트웨어
+
+이 프로그램에는 공개 소프트웨어(Qt, ONNX Runtime, FFmpeg 등)가 포함되어 있으며 각자의 사용 조건을 따릅니다. 설치 폴더의 `THIRD_PARTY_NOTICES.txt` 를 보세요.
+
+---
+
+<div align="center">
+
+ⓒ 2026 **DELICATE** · 문의: ygl0121@gmail.com
+
+</div>

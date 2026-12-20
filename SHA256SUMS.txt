@@ -1,0 +1,2 @@
+30b87193ba4169faed9029187b2b80e1242fadeb112de6de06a97a842a3a5f4e  DelicateBlur-Setup-0.5.0.exe
+28a88a59cf7ca8bd6776bb8e5a22714ca9b5f11efe2ee8b4de79f5f3c07358be  DelicateBlur-0.5.0-mac.dmg
